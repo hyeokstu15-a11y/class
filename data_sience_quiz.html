@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>데이터 퀴즈대회 워크북</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700&display=swap');
+        body { font-family: 'Nanum Gothic', sans-serif; line-height: 1.6; color: #333; background-color: #f0f9ff; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { color: #0077b6; border-bottom: 3px solid #0077b6; padding-bottom: 10px; }
+        h2 { color: #0096c7; margin-top: 30px; background: #e0f2fe; padding: 10px; border-left: 5px solid #0096c7; }
+        .box { border: 2px dashed #00b4d8; padding: 15px; border-radius: 10px; margin: 10px 0; background-color: #fafafa; }
+        .quiz-section { background: #fff3e0; padding: 20px; border-radius: 10px; margin-top: 40px; border: 2px solid #ffb74d; }
+        .highlight { color: #e63946; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background-color: #0077b6; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 데이터로 뚝딱! 나만의 퀴즈대회</h1>
+        <p>친구들 반가워요! 오늘은 <strong>테이블</strong>을 사용해서 멋진 퀴즈 게임을 만들어 볼 거예요.</p>
+
+        <h2>1. 변수와 신호 세팅하기</h2>
+        <div class="box">
+            <ul>
+                <li><strong>변수:</strong> 퀴즈번호, 선택한번호</li>
+                <li><strong>신호:</strong> 문제시작, 정답확인</li>
+            </ul>
+        </div>
+
+        <h2>2. 핵심 코딩 포인트</h2>
+        <p>가장 중요한 정답 확인 블록을 조립해 봅시다!</p>
+        <div class="box" style="font-family: monospace;">
+            만일 <span class="highlight">선택한번호</span> == <span class="highlight">테이블의 정답 열</span> 이라면?<br>
+            &nbsp;&nbsp;[정답입니다!] 2초 말하기<br>
+            &nbsp;&nbsp;[퀴즈번호] 에 1 만큼 더하기<br>
+            아니면?<br>
+            &nbsp;&nbsp;[틀렸습니다!] 2초 말하기
+        </div>
+
+        <div class="quiz-section">
+            <h2>📝 확인학습 퀴즈</h2>
+            <ol>
+                <li>테이블에서 <strong>가로 줄</strong>을 부르는 명칭은? (행 / 열)</li>
+                <li>다음 문제로 넘어가기 위해 1을 더해줘야 하는 변수는?</li>
+                <li>내가 클릭한 보기가 몇 번인지 저장하는 변수는?</li>
+                <li>테이블을 불러오기 위해 클릭해야 하는 메뉴 이름은?</li>
+                <li>모든 문제를 다 풀었을 때 프로그램이 종료되게 하려면 어떤 조건이 필요할까요?</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
